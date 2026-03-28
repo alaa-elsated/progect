@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html"> CrowdFund</a>
+        </div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search...">
+           <button onclick="search()">Search</button>
+        </div>
+        <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="create.html">Create</a>
+            <a href="login.html">Login</a>
+            <a href="MyCampaigns.html"> My Campaigns</a>
+        </div>
+        <div class="nav"></div>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Support Ideas That Matter</h1>
+            <p>Discover amazing campaigns and help bring ideas to life.</p>
+            <div class="hero-buttons">
+                <a href="create.html" class="btn primary">Start a Campaign</a>
+                <a href="#campaigns" class="btn secondary">Explore Campaigns</a>
+            </div>
+        </div>
+    </section>
+    <section class="featured" id="campaigns">
+        <h2>Featured Campaigns</h2>
+        <div class="campaigns-container" id="campaignsContainer">
+        </div>
+    </section>
+    <section class="stats">
+        <div class="stat">
+            <h2 id="usersCount">0</h2>
+            <p>Users</p>
+        </div>
+        <div class="stat">
+            <h2 id="campaignsCount">0</h2>
+            <p>Campaigns</p>
+        </div>
+        <div class="stat">
+            <h2 id="pledgesTotal">0</h2>
+            <p>Total Raised</p>
+        </div>
+    </section>
+    <section class="categories">
+        <h2>Categories</h2>
+        <div class="categories-container">
+            <button onclick="filterCategory('all')">All</button>
+            <button onclick="filterCategory('tech')">Tech</button>
+            <button onclick="filterCategory('music')">Music</button>
+            <button onclick="filterCategory('art')">Art</button>
+        </div>
+    </section>
+    <script src="index.js"></script>
+</body>
+<section class="how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps">
+        <div class="step">
+            <h3>1. Sign Up</h3>
+            <p>Create your account and join our platform.</p>
+        </div>
+        <div class="step">
+            <h3>2. Create Campaign</h3>
+            <p>Start your own campaign and share your idea.</p>
+        </div>
+        <div class="step">
+            <h3>3. Get Funded</h3>
+            <p>Receive support and reach your goal.</p>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+ <div class="logo" >
+            <a style="  font-size: 30px;" href="index.html"> CrowdFund</a>
+        </div>
+            <p>Start your journey and fund your ideas.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Campaigns</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: support@fundme.com</p>
+            <p>Phone: +20 112 593 1322</p>
+        </div>
+    </div>
+    <p class="footer-bottom">© 2026 FundMe. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

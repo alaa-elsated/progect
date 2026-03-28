@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8">
+  <title>My Campaigns</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial;
+      background: #f5f5f5;
+    }
+    .header {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      align-items: center;
+      padding: 15px 30px;
+      background: #7a5c41;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .logo a {
+      color: white;
+      font-size: 22px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .nav {
+      text-align: right;
+    }
+.nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+  th,td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background: #7a5c41;
+      color: white;
+    }
+    button {
+      padding: 5px 10px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .edit {
+      background: #4CAF50;
+      color: white;
+    }
+    .delete {
+      background: red;
+      color: white;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .create-btn {
+      background: #7a5c41;
+      color: white;
+      padding: 8px 15px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <a href="index.html">CrowdFund</a>
+    </div>
+    <div></div>
+    <div class="nav" id="navBar"></div>
+  </header>
+  <div class="container">
+    <div class="top-bar">
+      <h2>My Campaigns</h2>
+      <a href="create.html" class="create-btn">+ Create Campaign</a>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Goal</th>
+          <th>Deadline</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="myCampaigns"></tbody>
+    </table>
+    <h2 style="text-align:center; margin-top:40px;">My Pledges</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Campaign</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody id="pledgesTable"></tbody>
+    </table>
+  </div>
+  <script src="MyCampaigns.js"></script>
+</body>
+</html>

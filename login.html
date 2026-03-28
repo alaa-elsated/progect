@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body {
+      background: #f9f6f2;
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+    }
+
+    .auth-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 15px;
+    }
+
+    .auth-container {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      border: 1px solid #d5cbb3;
+    }
+
+    .auth-form-container {
+      flex: 1 1 400px;
+      padding: 40px;
+    }
+
+    .auth-form h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .auth-subtitle {
+      color: #666;
+      margin-bottom: 25px;
+    }
+
+    .form-label {
+      font-weight: 500;
+      margin-bottom: 5px;
+      display: block;
+    
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      margin-bottom: 20px;
+    }
+
+    .btn-primary {
+      background-color: #7a5c41;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .btn-primary:hover {
+      background-color: #5a3e2b;
+    }
+
+    .auth-form-footer {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .auth-image {
+      flex: 1 1 400px;
+      position: relative;
+      background: url('https://images.pexels.com/photos/5650026/pexels-photo-5650026.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') no-repeat center center/cover;
+    }
+
+    .auth-image-overlay {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.3);
+    }
+
+    .auth-image-content {
+      position: absolute;
+      bottom: 30px;
+      left: 30px;
+      color: #fff;
+    }
+
+    .auth-image-content h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .alert ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    @media(max-width: 768px) {
+      .auth-container {
+        flex-direction: column;
+      }
+      .auth-image {
+        height: 250px;
+      }
+    }
+  </style>
+ 
+</head>
+<body>
+
+<section class="auth-section">
+  <div class="auth-container">
+    
+    
+    <div class="auth-form-container">
+      <form  id="loginForm" class="auth-form">
+        <h2>Welcome Back</h2>
+        <p class="auth-subtitle">Sign in or sign up to continue.</p>
+        <label class="form-label">Email Address</label>
+        <input type="email" name="email" class="form-control" placeholder="you@example.com" required>
+
+        <label class="form-label">Password</label>
+        <input type="password" name="password" class="form-control" placeholder="••••••••" required>
+
+        <button type="submit" class="btn btn-primary">Log In</button>
+
+      </form>
+    </div>
+
+</section>
+ <script src="login.js"></script>
+</body>
+</html>
